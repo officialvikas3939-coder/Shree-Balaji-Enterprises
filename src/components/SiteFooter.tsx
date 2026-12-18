@@ -78,7 +78,7 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-primary-foreground/15 py-5 text-center text-xs text-primary-foreground/60">
-        © {new Date().getFullYear()} Shree Balaji Enterprises · GSTIN 08ABCDE1234F1Z5 · All prices inclusive of GST
+        © {new Date().getFullYear()} Shree Balaji Enterprises · GSTIN 08ABCDE1234F1Z5 · All prices inclusive of GST Vikas
       </div>
     </footer>
   );
