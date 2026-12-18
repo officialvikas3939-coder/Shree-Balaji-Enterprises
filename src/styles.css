@@ -3,11 +3,7 @@
 @import "tw-animate-css";
 
 @custom-variant dark (&:is(.dark *));
-<<<<<<< HEAD
 /*  */
-=======
-
->>>>>>> 136059ec29ad1bd7f514ec8ad57c2777f7c17920
 @theme inline {
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
