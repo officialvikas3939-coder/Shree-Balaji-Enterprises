@@ -97,6 +97,48 @@ function Home() {
           ))}
         </div>
       </section>
+      
+      <section className="mx-auto max-w-7xl px-4 py-20">
+        <div className="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-accent">Shop by category</p>
+            <h2 className="mt-3 font-display text-4xl font-semibold text-ink">Everything for door, kitchen &amp; bath</h2>
+            <div className="gold-rule mt-5" />
+          </div>
+          <Link to="/products" search={{ category: "all", sort: "featured", q: "" }} className="text-sm font-semibold text-ink underline hover:text-accent">
+            View full catalogue →
+          </Link>
+        </div>
+
+        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {categories.map((c) => (
+            <Link
+              key={c.slug}
+              to="/category/$slug"
+              params={{ slug: c.slug }}
+              className="card-elevated group overflow-hidden rounded-lg"
+            >
+              <div className="overflow-hidden bg-muted">
+                <img
+                  src={c.image}
+                  alt={c.name}
+                  loading="lazy"
+                  width={1024}
+                  height={1024}
+                  className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                />
+              </div>
+              <div className="p-5">
+                <h3 className="font-display text-xl font-semibold text-ink">{c.name}</h3>
+                <p className="mt-1 text-xs text-muted-foreground">{c.tagline}</p>
+                <p className="mt-3 text-xs font-semibold tracking-[0.2em] uppercase text-accent">
+                  {products.filter((p) => p.category === c.slug).length} products
+                </p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       {/* Categories */}
       <section className="mx-auto max-w-7xl px-4 py-20">
