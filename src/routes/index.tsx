@@ -148,7 +148,7 @@ function Home() {
     <div className="card-elevated group overflow-hidden rounded-lg bg-muted">
       <div className="overflow-hidden">
         <img
-          src="/images/shopcard2.png"
+          src="/images/shopcard2.PNG"
           alt="Shree Balaji Enterprises - Deals In & Product Profile Card"
           loading="lazy"
           className="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
