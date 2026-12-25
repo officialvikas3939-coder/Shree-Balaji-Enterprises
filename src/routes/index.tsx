@@ -98,47 +98,99 @@ function Home() {
         </div>
       </section>
       
-      <section className="mx-auto max-w-7xl px-4 py-20">
-        <div className="flex flex-wrap items-end justify-between gap-4">
-          <div>
-            <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-accent">Shop by category</p>
-            <h2 className="mt-3 font-display text-4xl font-semibold text-ink">Everything for door, kitchen &amp; bath</h2>
-            <div className="gold-rule mt-5" />
-          </div>
-          <Link to="/products" search={{ category: "all", sort: "featured", q: "" }} className="text-sm font-semibold text-ink underline hover:text-accent">
-            View full catalogue →
-          </Link>
-        </div>
+     <section className="mx-auto max-w-7xl px-4 py-20">
+  <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+    {/* Left Side: Image */}
+    <div className="card-elevated overflow-hidden rounded-lg bg-muted">
+      <img
+        src="/images/cardsection.jpeg" // Yahan apni image ka sahi path ya import daal dein
+        alt="Shree Balaji Enterprises - Hardware & Fittings"
+        loading="lazy"
+        className="w-full object-cover transition-transform duration-700 hover:scale-[1.02]"
+      />
+    </div>
 
-        <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {categories.map((c) => (
-            <Link
-              key={c.slug}
-              to="/category/$slug"
-              params={{ slug: c.slug }}
-              className="card-elevated group overflow-hidden rounded-lg"
-            >
-              <div className="overflow-hidden bg-muted">
-                <img
-                  src={c.image}
-                  alt={c.name}
-                  loading="lazy"
-                  width={1024}
-                  height={1024}
-                  className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-              </div>
-              <div className="p-5">
-                <h3 className="font-display text-xl font-semibold text-ink">{c.name}</h3>
-                <p className="mt-1 text-xs text-muted-foreground">{c.tagline}</p>
-                <p className="mt-3 text-xs font-semibold tracking-[0.2em] uppercase text-accent">
-                  {products.filter((p) => p.category === c.slug).length} products
-                </p>
-              </div>
-            </Link>
-          ))}
+    {/* Right Side: Content */}
+    <div>
+      <p className="text-[11px] font-semibold tracking-[0.3em] uppercase text-accent">
+        Your Hardware &amp; Fittings Destination
+      </p>
+      <h2 className="mt-3 font-display text-4xl font-semibold leading-tight text-ink">
+        Complete hardware solutions for every space.
+      </h2>
+      <div className="gold-rule mt-5" />
+
+      <p className="mt-6 text-base leading-relaxed text-muted-foreground">
+        <strong>Shree Balaji Enterprises</strong> mein aapka swagat hai[cite: 1]. Hum Jaipur mein homes aur projects ke liye modern, durable aur timeless finish wale architectural, kitchen, wardrobe, bathroom aur glass fittings provide karte hain[cite: 1].
+      </p>
+
+      {/* Highlights List */}
+      <ul className="mt-6 space-y-3 text-sm font-medium text-ink">
+        <li className="flex items-center gap-3">
+          <span className="h-2 w-2 rounded-full bg-accent" />
+          Architectural Hardware &amp; Designer Handles[cite: 1]
+        </li>
+        <li className="flex items-center gap-3">
+          <span className="h-2 w-2 rounded-full bg-accent" />
+          Modular Kitchen, Wardrobe &amp; Drawer Fittings[cite: 1]
+        </li>
+        <li className="flex items-center gap-3">
+          <span className="h-2 w-2 rounded-full bg-accent" />
+          Bathroom Accessories, Glass &amp; Sliding Systems[cite: 1]
+        </li>
+        <li className="flex items-center gap-3">
+          <span className="h-2 w-2 rounded-full bg-accent" />
+          Digital &amp; Mortise Locks, Hinges &amp; Curtain Rods[cite: 1]
+        </li>
+      </ul>
+
+      {/* Contact / Enquiry Details */}
+      <div className="mt-8 rounded-lg border border-muted bg-muted/40 p-5">
+        <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-accent">
+          Call for Enquiries[cite: 1]
+        </p>
+        <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 font-display text-lg font-semibold text-ink">
+          <a href="tel:6376403939" className="transition-colors hover:text-accent">
+            6376403939[cite: 1]
+          </a>
+          <span className="text-muted-foreground">•</span>
+          <a href="tel:9413141135" className="transition-colors hover:text-accent">
+            9413141135[cite: 1]
+          </a>
         </div>
-      </section>
+        <p className="mt-2 text-xs text-muted-foreground">
+          BS-18 Jagdamba Nagar, Dhawas, Jaipur - 302021[cite: 1]
+        </p>
+        <p className="mt-1 text-xs text-muted-foreground">
+          Email:{" "}
+          <a
+            href="mailto:vikasjangid3939@gmail.com"
+            className="underline transition-colors hover:text-accent"
+          >
+            vikasjangid3939@gmail.com[cite: 1]
+          </a>
+        </p>
+      </div>
+
+      {/* CTA Buttons */}
+      <div className="mt-8 flex flex-wrap items-center gap-4">
+        <a
+          href="tel:6376403939"
+          className="inline-flex items-center justify-center rounded-md bg-ink px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent"
+        >
+          Call Now
+        </a>
+        <Link
+          to="/products"
+          search={{ category: "all", sort: "featured", q: "" }}
+          className="text-sm font-semibold text-ink underline transition-colors hover:text-accent"
+        >
+          Explore catalogue →
+        </Link>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* Categories */}
       <section className="mx-auto max-w-7xl px-4 py-20">
