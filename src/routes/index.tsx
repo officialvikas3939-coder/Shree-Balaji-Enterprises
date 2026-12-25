@@ -97,7 +97,7 @@ function Home() {
           ))}
         </div>
       </section>
-
+  {/* My Shop Card */}
       <section className="mx-auto max-w-7xl px-4 py-20">
   <div className="flex flex-wrap items-end justify-between gap-4">
     <div>
@@ -110,7 +110,7 @@ function Home() {
       <div className="gold-rule mt-5" />
     </div>
     <p className="text-sm text-muted-foreground">
-      Vikas Jangid • Managing Director (MD) • Jaipur[cite: 2]
+      Vikas Jangid • Managing Director (MD) • Jaipur
     </p>
   </div>
 
@@ -131,7 +131,7 @@ function Home() {
             Director Visiting Card
           </h3>
           <p className="text-xs text-muted-foreground">
-            Contact, email &amp; Jaipur showroom address[cite: 2]
+            Contact, email &amp; Jaipur showroom address
           </p>
         </div>
         <a
@@ -174,6 +174,8 @@ function Home() {
     </div>
   </div>
 </section>
+
+
       {/* My New Section */}
       <section className="mx-auto max-w-7xl px-4 py-20">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
