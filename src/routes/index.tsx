@@ -205,38 +205,38 @@ function Home() {
             <ul className="mt-6 space-y-3 text-sm font-medium text-ink">
               <li className="flex items-center gap-3">
                 <span className="h-2 w-2 rounded-full bg-accent" />
-                Architectural Hardware &amp; Designer Handles[cite: 1]
+                Architectural Hardware &amp; Designer Handles
               </li>
               <li className="flex items-center gap-3">
                 <span className="h-2 w-2 rounded-full bg-accent" />
-                Modular Kitchen, Wardrobe &amp; Drawer Fittings[cite: 1]
+                Modular Kitchen, Wardrobe &amp; Drawer Fittings
               </li>
               <li className="flex items-center gap-3">
                 <span className="h-2 w-2 rounded-full bg-accent" />
-                Bathroom Accessories, Glass &amp; Sliding Systems[cite: 1]
+                Bathroom Accessories, Glass &amp; Sliding Systems
               </li>
               <li className="flex items-center gap-3">
                 <span className="h-2 w-2 rounded-full bg-accent" />
-                Digital &amp; Mortise Locks, Hinges &amp; Curtain Rods[cite: 1]
+                Digital &amp; Mortise Locks, Hinges &amp; Curtain Rods
               </li>
             </ul>
 
             {/* Contact / Enquiry Details */}
             <div className="mt-8 rounded-lg border border-muted bg-muted/40 p-5">
               <p className="text-[11px] font-semibold tracking-[0.2em] uppercase text-accent">
-                Call for Enquiries[cite: 1]
+                Call for Enquiries
               </p>
               <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-1 font-display text-lg font-semibold text-ink">
                 <a href="tel:6376403939" className="transition-colors hover:text-accent">
-                  6376403939[cite: 1]
+                  6376403939
                 </a>
                 <span className="text-muted-foreground">•</span>
                 <a href="tel:9413141135" className="transition-colors hover:text-accent">
-                  9413141135[cite: 1]
+                  9413141135
                 </a>
               </div>
               <p className="mt-2 text-xs text-muted-foreground">
-                BS-18 Jagdamba Nagar, Dhawas, Jaipur - 302021[cite: 1]
+                BS-18 Jagdamba Nagar, Dhawas, Jaipur - 302021
               </p>
               <p className="mt-1 text-xs text-muted-foreground">
                 Email:{" "}
@@ -244,7 +244,7 @@ function Home() {
                   href="mailto:vikasjangid3939@gmail.com"
                   className="underline transition-colors hover:text-accent"
                 >
-                  vikasjangid3939@gmail.com[cite: 1]
+                  vikasjangid3939@gmail.com
                 </a>
               </p>
             </div>
