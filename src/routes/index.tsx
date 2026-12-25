@@ -199,8 +199,7 @@ function Home() {
             <div className="gold-rule mt-5" />
 
             <p className="mt-6 text-base leading-relaxed text-muted-foreground">
-              <strong>Shree Balaji Enterprises</strong> mein aapka swagat hai[cite: 1]. Hum Jaipur mein homes aur projects ke liye modern, durable aur timeless finish wale architectural, kitchen, wardrobe, bathroom aur glass fittings provide karte hain[cite: 1].
-            </p>
+              <strong> Welcome to Shree Balaji Enterprises.</strong> We provide modern, durable architectural, kitchen, wardrobe, bathroom, and glass fittings with timeless finishes for homes and projects in Jaipur.</p>
 
             {/* Highlights List */}
             <ul className="mt-6 space-y-3 text-sm font-medium text-ink">
