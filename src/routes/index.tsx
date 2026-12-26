@@ -231,7 +231,7 @@ function Home() {
                   6376403939
                 </a>
                 <span className="text-muted-foreground">•</span>
-                <a href="tel:9413141135" className="transition-colors hover:text-accent">
+                <a href="tel:9414314135" className="transition-colors hover:text-accent">
                   9414314135
                 </a>
               </div>
