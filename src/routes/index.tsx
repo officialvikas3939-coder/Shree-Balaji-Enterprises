@@ -232,7 +232,7 @@ function Home() {
                 </a>
                 <span className="text-muted-foreground">•</span>
                 <a href="tel:9413141135" className="transition-colors hover:text-accent">
-                  9413141135
+                  9414314135
                 </a>
               </div>
               <p className="mt-2 text-xs text-muted-foreground">
